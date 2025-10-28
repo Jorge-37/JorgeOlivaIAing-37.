@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú Parrillero — Mi Parrillada</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Inter", sans-serif;
+      color: #f1e1cc;
+      background: radial-gradient(circle at top, #2c1a0c, #120805);
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      color: #ffcc66;
+      margin-top: 50px;
+      font-size: 2.5em;
+      text-shadow: 0 0 10px rgba(255, 204, 102, 0.5);
+      animation: fadeDown 1s ease;
+    }
+
+    .menu {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+      margin: 60px auto;
+      max-width: 1100px;
+    }
+
+    .plato {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 204, 102, 0.2);
+      border-radius: 15px;
+      padding: 20px;
+      width: 280px;
+      transition: 0.4s;
+      cursor: pointer;
+    }
+
+    .plato:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 20px rgba(255, 204, 102, 0.4);
+    }
+
+    .plato img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    h3 {
+      color: #ffcc66;
+      margin-top: 10px;
+      font-size: 1.3em;
+    }
+
+    p {
+      font-size: 0.95em;
+      color: #d8c0a3;
+    }
+
+    a.volver {
+      display: inline-block;
+      margin-top: 40px;
+      color: #ffcc66;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    a.volver:hover {
+      color: #fff;
+      text-shadow: 0 0 10px #ffcc66;
+    }
+
+    footer {
+      margin-top: 60px;
+      font-size: 0.85em;
+      color: #b6a080;
+    }
+
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Menú Parrillero</h1>
+
+  <div class="menu">
+    <div class="plato">
+      <img src="imagenes/bife.png" alt="Bife de toro">
+      <h3>Bife de toro</h3>
+      <p>Jugoso corte premium a la parrilla con papas rústicas.</p>
+    </div>
+
+    <div class="plato">
+      <img src="imagenes/pollo.jpeg" alt="Pollo a la parrilla">
+      <h3>Pollo a la parrilla</h3>
+      <p>Marinado con hierbas, asado a fuego lento e irresistible.</p>
+    </div>
+
+    <div class="plato">
+      <img src="imagenes/chorizo.jpeg" alt="Chorizo parrillero">
+      <h3>Chorizo Parrillero</h3>
+      <p>Sabores auténticos del campo con un toque casero.</p>
+    </div>
+  </div>
+
+  <a href="restaurante.html" class="volver">← Volver al inicio</a>
+
+  <footer>
+    © 2025 Jorge Oliva — Mi Parrillada. Tradición y fuego en cada plato
+  </footer>
+
+</body>
+</html>
